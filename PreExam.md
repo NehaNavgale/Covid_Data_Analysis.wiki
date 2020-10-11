@@ -1,4 +1,4 @@
-# Pre-Exam
+# Pre-Exam (Covid Data Analysis)
 
 ## Team Members (Team#5):
 Neha Navgale
@@ -11,10 +11,8 @@ Christian Barlow
 
 Jayadeep Kumar Reddy Singareddi
 
-
-## Covid Data Analysis
-## _Neha Navgale_
-### Task 1: Find the total number cases in each state of USA.
+## Neha Navgale
+### _Task 1: Find the total number cases in each state of USA._
 ![](https://github.com/NehaNavgale/Covid_Data_Analysis/blob/master/Images/upload_hdfs.png)
 
 ![](https://github.com/NehaNavgale/Covid_Data_Analysis/blob/master/Images/Hue_uploded_output.png)
@@ -23,13 +21,13 @@ Jayadeep Kumar Reddy Singareddi
 
 ![](https://github.com/NehaNavgale/Covid_Data_Analysis/blob/master/Images/stateCase_output.png)
 
-### Task 2: Find total number of deaths in each state of USA.
+### _Task 2: Find total number of deaths in each state of USA._
 
 ![](https://github.com/NehaNavgale/Covid_Data_Analysis/blob/master/Images/stateDeathCount_cmd.png)
 
 ![](https://github.com/NehaNavgale/Covid_Data_Analysis/blob/master/Images/stateDeathCount_output.png)
 
-### Task 3: Find the count of highest single day case and the state.
+### _Task 3: Find the count of highest single day case and the state._
 
 ![](https://github.com/NehaNavgale/Covid_Data_Analysis/blob/master/Images/hive_covid_table.png)
 
