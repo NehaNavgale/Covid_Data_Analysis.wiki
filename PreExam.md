@@ -40,11 +40,12 @@ Steps Performed:
 ![](https://github.com/NehaNavgale/Covid_Data_Analysis/blob/master/Images/hive_covid_table.png)
 
 2. Executed below query on table to generate the single day highest case and state.
+![](https://github.com/NehaNavgale/Covid_Data_Analysis/blob/master/Images/single_day_highest.png)
 
 ### _Task 4: Find the states where number of cases are higher in october._
 Steps Performed:
 1. Executed below query on table to generate the output.
-
+![](https://github.com/NehaNavgale/Covid_Data_Analysis/blob/master/Images/Max_Cases_oct.png)
 
 ## _Andrew Poitras_
 ## _Krishnapriya Akula_
