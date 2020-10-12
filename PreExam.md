@@ -12,8 +12,13 @@ Christian Barlow
 Jayadeep Kumar Reddy Singareddi
 
 ## Neha Navgale
-### _Task 1: Find the total number cases in each state of USA._
-Steps Performed:
+### _Task 1: Implement MapReduce algorithm for finding total cases in each state and run the MapReduce job on Apache Hadoop.._
+Approach:
+The dataset is in csv format and contains data of cases, deaths on each date in each state. 
+
+In map phase, we will look only for new cases and will sort and Group them based on state and discard other details and finally reduce them to get the total cases of each state.
+
+Workflow:
 1. Uploaded dataset on hadoop
 ![](https://github.com/NehaNavgale/Covid_Data_Analysis/blob/master/Images/upload_hdfs.png)
 
