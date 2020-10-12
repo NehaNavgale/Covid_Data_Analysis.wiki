@@ -52,6 +52,11 @@ Steps Performed:
 1. Executed below query on table to generate the output.
 ![](https://github.com/NehaNavgale/Covid_Data_Analysis/blob/master/Images/Max_Cases_oct.png)
 
+### _Task 5: Find the death rate for each state and identify the state where death rate is higher_
+Steps Performed:
+1. Executed below query on table to generate the output.
+
+
 ## _Andrew Poitras_
 ## _Krishnapriya Akula_
 ## _Christian Barlow_
